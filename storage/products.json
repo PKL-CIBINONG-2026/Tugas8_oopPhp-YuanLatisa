@@ -1,0 +1,32 @@
+[
+    {
+        "type": "physical",
+        "sku": "KB-001",
+        "name": "Keyboard Mechanical 75%",
+        "price": 450000,
+        "weightGram": 850,
+        "stock": 5
+    },
+    {
+        "type": "physical",
+        "sku": "MS-002",
+        "name": "Mouse Wireless Ergonomic",
+        "price": 175000,
+        "weightGram": 250,
+        "stock": 2
+    },
+    {
+        "type": "digital",
+        "sku": "EB-003",
+        "name": "E-Book Mastering PHP 8 OOP",
+        "price": 120000,
+        "downloadUrl": "https://cdn.toko.test/ebooks/php8-oop.pdf"
+    },
+    {
+        "type": "digital",
+        "sku": "CS-004",
+        "name": "Video Course Clean Architecture",
+        "price": 250000,
+        "downloadUrl": "https://cdn.toko.test/courses/clean-arch"
+    }
+]
